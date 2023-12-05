@@ -9,7 +9,7 @@ Carlos Berkenbrock, Nicolas Ian Bizotto e Igor Martins
 2023 – Faculdade Cesusc
 
 <p>
-  <img height="500" src="./img/demo.gif">
+  <img height="500" src="./img/demo.mp4">
 </p>
 
 ## 1. INTRODUÇÃO
