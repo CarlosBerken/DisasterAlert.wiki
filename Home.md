@@ -8,6 +8,10 @@ Carlos Berkenbrock, Nicolas Ian Bizotto e Igor Martins
 
 2023 – Faculdade Cesusc
 
+<p>
+  <img height="500" src="./img/demo.gif">
+</p>
+
 ## 1. INTRODUÇÃO
 
 Esta seção tem por objetivo documentar o projeto referente ao Projeto de Conclusão do Curso de Análise e Desenvolvimento de Sistemas da Faculdade Cesusc. Nas próximas seções, serão apresentados os principais problemas que motivaram a realização deste projeto, a ferramenta de planejamento estratégico (Business Model Canvas), a visão geral da solução, e a descrição dos principais usuários da ferramenta.
