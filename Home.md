@@ -4,7 +4,7 @@
 
 **Equipe**:
 
-Carlos Berkenbrock, Nicolas Ian Bizotto e Igor Martins
+Carlos Berkenbrock, Nicolas Ian Bizotto
 
 2023 – Faculdade Cesusc
 
